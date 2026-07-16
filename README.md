@@ -1,7 +1,7 @@
 
 # Hi there, I'm Madheeha Banu! 👋
 
-🎓 **BICT (Hons) Graduate** | University of Vavuniya, 2026  
+🎓 **BICT (Hons) underGraduate** | University of Vavuniya, 2026  
 💻 **Full Stack Developer Intern** | Building scalable web applications  
 🚀 Passionate about creating impactful digital solutions
 
@@ -72,7 +72,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/madheeha-banu)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MadheehaBanu)
-[![Email](https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+[![Email](https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto://madheehabanum67@gmail.com)
 
 ---
 
